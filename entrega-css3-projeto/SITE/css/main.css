@@ -1,0 +1,7 @@
+/* main.css just ensures variables are available and sets tiny helpers */
+@import "variables.css";
+@import "layout.css";
+@import "components.css";
+
+/* small utility */
+body { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }

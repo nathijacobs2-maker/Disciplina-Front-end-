@@ -1,0 +1,73 @@
+/* Container and grid */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+/* CSS Grid 12 columns system - helper classes */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  align-items: start;
+}
+
+/* grid-span helpers: default for desktop */
+.grid-span-12 { grid-column: span 12; }
+.grid-span-6  { grid-column: span 6; }
+.grid-span-4  { grid-column: span 4; }
+.grid-span-3  { grid-column: span 3; }
+.grid-span-2  { grid-column: span 2; }
+
+/* header layout */
+.header-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Hero specifics */
+.hero-section {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-5) 0;
+}
+.hero-content { grid-column: span 7; }
+.hero-image { grid-column: span 5; }
+
+/* Grid gap utility */
+.grid-gap { gap: var(--space-3); }
+
+/* Responsive breakpoints (5) */
+@media (max-width: 1200px) { /* large desktop */ }
+@media (max-width: 992px) {
+  .hero-content { grid-column: span 12; order: 2; }
+  .hero-image { grid-column: span 12; order: 1; }
+  .grid-span-6 { grid-column: span 6; }
+}
+@media (max-width: 768px) {
+  .grid { grid-template-columns: repeat(6, 1fr); }
+  .grid-span-6 { grid-column: span 6; }
+  .grid-span-4 { grid-column: span 6; }
+  .grid-span-3 { grid-column: span 3; }
+  .hero-section { padding: var(--space-4) 0; }
+}
+@media (max-width: 576px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+  .grid-span-4 { grid-column: span 4; }
+  .grid-span-6 { grid-column: span 4; }
+}
+@media (max-width: 400px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-span-4, .grid-span-6, .grid-span-12 { grid-column: span 2; }
+}
+
+/* Utility */
+.text-center { text-align: center; }
+.mt-1 { margin-top: var(--space-1); }
+.mt-2 { margin-top: var(--space-2); }
+.p-2 { padding: var(--space-2); }

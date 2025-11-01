@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PELUDINHOS</title>
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="logo"> PELUDINHOS</div>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#">Início</a></li>
+          <li class="dropdown">
+            <a href="#">Projetos ▾</a>
+            <ul class="submenu">
+              <li><a href="#">Educação</a></li>
+              <li><a href="#">Saúde</a></li>
+              <li><a href="#">Meio Ambiente</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Sobre</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-label="Abrir menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero grid-span-12 hero-section">
+      <div class="hero-content">
+        <h1>Transformando comunidades</h1>
+        <p>Projetos locais que promovem educação, saúde e sustentabilidade.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#">Conheça nossos projetos</a>
+          <a class="btn btn-ghost" href="#">Doe agora</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/cropped-cropped-Icone-site.png" alt="Voluntários trabalhando" />
+      </div>
+    </section>
+
+    <section class="grid grid-gap projects-section">
+      <h2 class="grid-span-12">Projetos em destaque</h2>
+
+      <article class="card grid-span-4">
+        <img src="img/pngtree-head-shape-library-bookshelf-png-image_5304259.jpg" alt="Projeto 1" class="card-img"/>
+        <h3>Educação para todos</h3>
+        <p>Oficinas, reforço escolar e capacitação de professores.</p>
+        <div class="card-footer">
+          <span class="badge">Educação</span>
+          <a class="btn btn-sm" href="#">Ver projeto</a>
+        </div>
+      </article>
+
+      <article class="card grid-span-4">
+        <img src="img/763736e7-36c3-469c-b8a3-8dc27e7e3e8d.png" alt="Projeto 2" class="card-img"/>
+        <h3>Saúde Comunitária</h3>
+        <p>Campanhas de prevenção e cuidado básico de saúde.</p>
+        <div class="card-footer">
+          <span class="badge">Saúde</span>
+          <a class="btn btn-sm" href="#">Ver projeto</a>
+        </div>
+      </article>
+
+      <article class="card grid-span-4">
+        <img src="img/images.jpg" alt="Projeto 3" class="card-img"/>
+        <h3>Horta Urbana</h3>
+        <p>Iniciativa sustentável que conecta famílias à produção de alimento.</p>
+        <div class="card-footer">
+          <span class="badge">Sustentabilidade</span>
+          <a class="btn btn-sm" href="#">Ver projeto</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid grid-gap contact-section">
+      <h2 class="grid-span-12">Fale conosco</h2>
+
+      <form class="form grid-span-6" id="contactForm" novalidate>
+        <label for="name">Nome</label>
+        <input id="name" name="name" required placeholder="Seu nome" />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="seu@exemplo.com"/>
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <div class="form-actions">
+          <button class="btn" type="submit">Enviar</button>
+        </div>
+      </form>
+
+      <aside class="contact-info card grid-span-6">
+        <h3>Visite-nos</h3>
+        <p>Rua Cuibá,1475 — Cidade Natal/RN</p>
+        <div class="alert alert-info">Horário de atendimento: seg-sex 9h–17h</div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 PELUDINHOS— Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
